@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "461212972475",
+    "firebase_url": "https://husa-spa-default-rtdb.firebaseio.com",
+    "project_id": "husa-spa",
+    "storage_bucket": "husa-spa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461212972475:android:b1e10aa152fd47e665c09e",
+        "android_client_info": {
+          "package_name": "husaspa.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9AMODzckDfAb9yQiLYCmryjg3JMROlwI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
